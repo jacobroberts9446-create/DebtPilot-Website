@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DebtPilot helps you test financial decisions before you make them." />
+  <title>DebtPilot — Try financial decisions before you make them</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="DebtPilot home">
+        <span class="brand-mark" aria-hidden="true">DP</span>
+        <span>DebtPilot</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#sandbox">Sandbox</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#roadmap">Roadmap</a>
+        <a class="button button-small" href="#beta">Join the beta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Offline-first financial planning</p>
+          <h1>Try financial decisions <span>before you make them.</span></h1>
+          <p class="hero-text">
+            DebtPilot turns your paychecks, bills, debts, savings goals, and real-life plans
+            into a clear financial forecast—without requiring access to your bank account.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="#beta">Join the beta waitlist</a>
+            <a class="button button-secondary" href="#sandbox">See how it works</a>
+          </div>
+
+          <div class="trust-row" aria-label="Product principles">
+            <span>✓ Local by default</span>
+            <span>✓ No bank login</span>
+            <span>✓ Explainable results</span>
+          </div>
+        </div>
+
+        <div class="app-preview" aria-label="DebtPilot dashboard preview">
+          <div class="preview-window">
+            <div class="preview-topbar">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <strong>DebtPilot</strong>
+              <span class="preview-version">Beta</span>
+            </div>
+            <div class="preview-body">
+              <aside class="preview-sidebar">
+                <span class="active">Dashboard</span>
+                <span>Plans</span>
+                <span>Sandbox</span>
+                <span>Scenarios</span>
+                <span>Progress</span>
+              </aside>
+              <div class="preview-content">
+                <div class="metric-grid">
+                  <div class="metric">
+                    <small>Total debt</small>
+                    <strong>$38,412</strong>
+                    <em>↓ $2,846 this year</em>
+                  </div>
+                  <div class="metric">
+                    <small>Debt-free</small>
+                    <strong>Jun 2031</strong>
+                    <em>7 months sooner</em>
+                  </div>
+                  <div class="metric">
+                    <small>Interest saved</small>
+                    <strong>$1,243</strong>
+                    <em>Sandbox scenario</em>
+                  </div>
+                </div>
+
+                <div class="chart-card">
+                  <div class="chart-heading">
+                    <strong>Debt forecast</strong>
+                    <span>Current vs. scenario</span>
+                  </div>
+                  <div class="fake-chart" aria-hidden="true">
+                    <div class="chart-line line-one"></div>
+                    <div class="chart-line line-two"></div>
+                    <div class="chart-axis"></div>
+                  </div>
+                </div>
+
+                <div class="sandbox-strip">
+                  <div>
+                    <small>Sandbox change</small>
+                    <strong>Pay $100 extra per paycheck</strong>
+                  </div>
+                  <button type="button">Compare</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Built for real decisions</p>
+          <h2>More than a debt calculator.</h2>
+          <p>DebtPilot combines forecasting, scenario testing, progress tracking, and clear reporting in one private desktop application.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">◫</span>
+            <h3>Paycheck-by-paycheck planning</h3>
+            <p>See exactly how income, bills, minimums, savings, and extra payments fit into each paycheck.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">↔</span>
+            <h3>Scenario comparison</h3>
+            <p>Compare snowball, avalanche, custom ordering, and alternative spending or savings plans side by side.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">◎</span>
+            <h3>Forecast vs. actual</h3>
+            <p>Track real payments and balances without overwriting the plan that produced your original forecast.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">▤</span>
+            <h3>Professional reports</h3>
+            <p>Generate Excel and future PDF reports with summaries, timelines, charts, and detailed schedules.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">⌁</span>
+            <h3>Version history</h3>
+            <p>Keep a durable record of how your plan changed and restore previous versions when needed.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">◇</span>
+            <h3>Explainable results</h3>
+            <p>Understand why a recommendation changes your payoff date, interest, savings, or available cash.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sandbox-section" id="sandbox">
+      <div class="container sandbox-grid">
+        <div>
+          <p class="eyebrow">The Financial Sandbox</p>
+          <h2>Ask “what if?” without changing your real plan.</h2>
+          <p class="lead">
+            Test an extra payment, a temporary spending change, a new income amount, a savings pause,
+            or a different debt order. DebtPilot recalculates the outcome while your saved plan stays untouched.
+          </p>
+
+          <div class="sandbox-list">
+            <div><span>01</span><p><strong>Change an assumption.</strong><br>Add income, reduce spending, move a debt, or schedule a life event.</p></div>
+            <div><span>02</span><p><strong>See the impact.</strong><br>Review payoff date, interest, savings, cash flow, and milestone changes.</p></div>
+            <div><span>03</span><p><strong>Choose what happens next.</strong><br>Discard it, save it as a scenario, or apply it as a new plan version.</p></div>
+          </div>
+        </div>
+
+        <div class="comparison-card">
+          <div class="comparison-header">
+            <div>
+              <small>Scenario</small>
+              <strong>Extra $100 per paycheck</strong>
+            </div>
+            <span class="status-pill">Temporary</span>
+          </div>
+
+          <div class="comparison-row">
+            <span>Debt-free date</span>
+            <div><del>Jan 2032</del><strong>Jun 2031</strong></div>
+          </div>
+          <div class="comparison-row">
+            <span>Projected interest</span>
+            <div><del>$7,820</del><strong>$6,577</strong></div>
+          </div>
+          <div class="comparison-row">
+            <span>Time saved</span>
+            <div><strong>7 months</strong></div>
+          </div>
+          <div class="comparison-row">
+            <span>Interest saved</span>
+            <div><strong>$1,243</strong></div>
+          </div>
+
+          <div class="comparison-actions">
+            <button type="button" class="button button-secondary">Discard</button>
+            <button type="button" class="button">Save scenario</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section privacy-section" id="privacy">
+      <div class="container privacy-grid">
+        <div class="privacy-badge" aria-hidden="true">⌂</div>
+        <div>
+          <p class="eyebrow">Privacy-first by design</p>
+          <h2>Your plan belongs to you.</h2>
+          <p class="lead">
+            DebtPilot is designed as an offline-first Windows application. You can create plans,
+            run forecasts, and track progress without sharing bank credentials or uploading your financial history.
+          </p>
+          <div class="privacy-points">
+            <span>No bank connection required</span>
+            <span>Local storage by default</span>
+            <span>Optional exports and backups</span>
+            <span>No automatic financial-data uploads</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Product roadmap</p>
+          <h2>Built in clear, focused releases.</h2>
+        </div>
+
+        <div class="roadmap">
+          <article class="roadmap-item complete">
+            <span>v1.2</span>
+            <div>
+              <h3>Financial Foundation</h3>
+              <p>Planning engine, saved plans, version history, progress tracking, installer, and reporting.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-item current">
+            <span>v1.3</span>
+            <div>
+              <h3>Interactive Financial Planning</h3>
+              <p>Desktop GUI, Financial Sandbox, Scenario Builder, Snowball Optimizer, Dashboard, and Workbook 2.0.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-item">
+            <span>v1.4</span>
+            <div>
+              <h3>Financial Intelligence</h3>
+              <p>Financial Decision Center, AI Planning Assistant, explanations, recommendations, and Decision Replay.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-item">
+            <span>Future</span>
+            <div>
+              <h3>Complete and Connected Planning</h3>
+              <p>Goals, net worth, cash-flow calendar, advanced analytics, mobile companion, and optional cloud backup.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beta-section" id="beta">
+      <div class="container beta-card">
+        <div>
+          <p class="eyebrow">Help shape DebtPilot</p>
+          <h2>Join the beta waitlist.</h2>
+          <p>Get early access announcements and help test the Windows desktop application.</p>
+        </div>
+
+        <form class="beta-form" id="beta-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          <button class="button" type="submit">Join the waitlist</button>
+          <p class="form-note" id="form-note">Signup collection will be connected before launch. No spam.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark">DP</span><span>DebtPilot</span></a>
+        <p>Understand the financial consequences of your decisions before you make them.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#beta">Beta</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> DebtPilot</span>
+      <span>Planning software, not financial advice.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
